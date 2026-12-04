@@ -1,0 +1,97 @@
+# Conectado A
+
+Sistema desenvolvido para o Projeto Integrador Extensionista II (PIE II).
+
+## Tecnologias
+
+- Node.js
+- Express
+- MySQL
+- Vite
+- JavaScript
+- JWT
+- bcrypt
+
+## Como executar
+
+```bash
+vp install
+```
+
+### Banco de Dados
+
+```sql
+SOURCE database/schema.sql;
+SOURCE database/seed.sql;
+```
+
+### Configuração
+
+Copie o arquivo:
+
+```bash
+.env.example
+```
+
+para:
+
+```bash
+.env
+```
+
+Preencha:
+
+```env
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=123456
+DB_NAME=conectadoa
+JWT_SECRET=sua_chave_secreta
+```
+
+### Iniciar API
+
+```bash
+vp run api
+```
+
+### Iniciar Frontend
+
+```bash
+vp dev
+```
+
+### Acesso
+
+http://localhost:5173
+
+## Usuário de Demonstração
+
+Email:
+
+```text
+voluntario@exemplo.com
+```
+
+Senha:
+
+```text
+conectadoa123
+```
+
+## Funcionalidades
+
+- Login com JWT
+- Logout
+- Cadastro de doadores
+- Edição de doadores
+- Exclusão de doadores
+- Registro de doações
+- Consulta de doações
+- Integração com MySQL
+- Interface responsiva
+
+## Autor
+
+Anderson Neves
